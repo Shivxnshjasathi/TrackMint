@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137648231847",
+    "project_id": "trackmint-73476",
+    "storage_bucket": "trackmint-73476.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137648231847:android:8abaed047510ea4a535282",
+        "android_client_info": {
+          "package_name": "com.zincstate.uilearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvmWAsjMs6WB-_ulTd_mP3gyDkWVkMCXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
